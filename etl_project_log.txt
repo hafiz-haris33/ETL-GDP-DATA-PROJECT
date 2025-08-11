@@ -1,0 +1,8 @@
+2025-Aug-11-13:36:54 : Preliminaries complete. Initiating ETL process.
+2025-Aug-11-13:37:00 : Data extraction complete. Initiating transformation.
+2025-Aug-11-13:37:00 : Data transformation complete. Initiating loading to CSV.
+2025-Aug-11-13:37:00 : Data saved to CSV file.
+2025-Aug-11-13:37:00 : SQL Connection initiated.
+2025-Aug-11-13:37:00 : 	Data loaded to Database as table. Running the query.
+2025-Aug-11-13:37:00 : Process Complete.
+2025-Aug-11-13:37:00 : Server Connection closed
